@@ -6,7 +6,7 @@ EasyMoq is here helps to help us in writing unit-tests and integration tests for
 Features:
 
 1. Takes a class, mocks all of its dependencies (as taken in the constructor) recursively, and leaves us to write only the code that's really relevant to the our tests.
-### Example:
+#### Example:
 If we have the following classes and interfaces:
 ```csharp
 public interface IInterface1
