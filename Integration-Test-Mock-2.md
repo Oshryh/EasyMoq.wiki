@@ -1,6 +1,6 @@
 ## CoupleInterfaceWithClass functionality example
 
-#### A few interesting thing are happening in this example:
+#### A couple of interesting thing are happening in this example:
 1. Whenever a method was not specifically mocked (with the Setup method), the instance from the container will be used.
 2. Even if one method is mocked, and another method in the same class is not, the one which was not mocked will run as it normally would, as long as the **CoupleInterfaceWithClass** method is used (if the mocked dependency is an interface).
 
