@@ -1,0 +1,2 @@
+* [Simple Mock](https://github.com/Oshryh/EasyMoq/wiki/_Sidebar.Simple-Mock)
+* [IntegrationTestMock - One method mocked and one running normally in the same class.](https://github.com/Oshryh/EasyMoq/wiki/Integration-Test-Mock-1)
